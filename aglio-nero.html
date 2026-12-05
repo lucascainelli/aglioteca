@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aglio nero, due teste — Aglioteca</title>
-<meta name="description" content="Due teste di aglio nero italiano in un cubo trasparente, con la sua scheda. Prenota il tuo: si apre il 1 gennaio 2027.">
+<meta name="description" content="Due teste di aglio nero italiano in un cubo trasparente, con la sua scheda.">
 <meta property="og:title" content="Aglio nero, due teste — Aglioteca">
 <meta property="og:description" content="Due teste di aglio nero italiano in un cubo trasparente, con la sua scheda.">
 <meta property="og:type" content="website">
@@ -168,7 +168,7 @@
 <header>
   <div class="wrap">
     <a class="logo" href="/">Aglio<span>teca</span></a>
-    <span class="pill">Apre il 1 gennaio 2027</span>
+    <span class="pill">Aperto</span>
   </div>
 </header>
 
@@ -180,7 +180,7 @@
         <h1>Aglio nero, <em>due teste.</em></h1>
         <p class="lead">Aglio nero italiano in un cubo trasparente, con la sua scheda di racconto.</p>
         <div class="diamond" aria-hidden="true"><i></i></div>
-        <a class="btn" href="#avviso">Prenota il mio</a>
+        <a class="btn" href="#ordina">Ordina</a>
         <a class="btn ghost" href="#dettagli">Cosa ricevi</a>
       </div>
       <img class="bulb" src="aglio.png" alt="Una testa d'aglio nero" width="600" height="678">
@@ -205,58 +205,27 @@
         <div class="price">
           <p class="eyebrow">Prezzo</p>
           <div class="big">35 €<small> a confezione</small></div>
-          <p class="tot">Prezzo IVA inclusa, spedizione compresa. Si apre il 1 gennaio 2027: prenotando oggi non paghi nulla.</p>
-          <table>
-            <thead><tr><th>Cosa</th><th>Quando</th></tr></thead>
-            <tbody>
-              <tr><td>Prenotazione</td><td>Adesso, gratis</td></tr>
-              <tr><td>Conferma e acquisto</td><td>Da gennaio 2027</td></tr>
-            </tbody>
-          </table>
+          <p class="tot">Spedizione compresa.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="signup" id="avviso">
+  <section class="signup" id="ordina">
     <div class="wrap">
-      <p class="eyebrow">1 gennaio 2027</p>
-      <h2 style="margin-top:14px">Prenota <em>il tuo aglio nero.</em></h2>
-      <p class="lead">Lascia la tua email: all'apertura ti scriviamo per confermare. Non paghi nulla adesso e non sei obbligato a comprare.</p>
-      <form class="signform" id="signform" novalidate>
-        <label for="em">Il tuo indirizzo email</label>
-        <input id="em" name="EMAIL" type="email" placeholder="nome@esempio.it" autocomplete="email" required>
-        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
-        <input type="hidden" name="locale" value="it">
-        <label class="chk"><input type="checkbox" name="OPT_IN" id="optin" value="1" required><span>Acconsento a ricevere comunicazioni su Aglioteca e ho letto l'<a href="privacy.html">informativa privacy</a>.</span></label>
-        <button class="btn" type="submit">Prenota il mio</button>
-        <p class="fmsg" id="fmsg" role="status" aria-live="polite"></p>
-        <p class="fnote">Puoi annullare l'iscrizione in qualsiasi momento dal link in ogni mail.</p>
-      </form>
-      <script>
-      (function(){
-        var f=document.getElementById('signform'),m=document.getElementById('fmsg'),b=f.querySelector('button');
-        var URL="https://87c3c96e.sibforms.com/serve/MUIFAGwVQtaX5kx1nlvsPBDIvRDBfOFqEi_d7m-EeqBaYSI8QxdY5C067_YAGuS3AQF-U-fMdLZ77aWIqC7Wh6JzQHhDMMram748sPkKi6La2lZRpTmYV4CAN8ozvQ5uORnowWopmiFbxpeb5KNod6OzoILNXuE_k873GBAc3lZxQKhHYfWwuMCwXKWCaa3eTcmHcLAx4gVHp6VvJw==?isAjax=1";
-        f.addEventListener('submit',function(e){
-          e.preventDefault(); m.className='fmsg';
-          var em=f.EMAIL.value.trim();
-          if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent='Controlla l\'indirizzo email.';m.className='fmsg err';return;}
-          if(!f.OPT_IN.checked){m.textContent='Serve il consenso per iscriverti.';m.className='fmsg err';return;}
-          b.disabled=true;
-          fetch(URL,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
-            if(d&&d.success){f.reset();m.textContent='Fatto. Ti abbiamo scritto: conferma l\'iscrizione dal link nella mail (controlla anche lo spam).';m.className='fmsg ok';}
-            else{m.textContent='Non è andata: riprova o scrivi a info@aglioteca.it.';m.className='fmsg err';}
-          }).catch(function(){m.textContent='Non è andata: riprova o scrivi a info@aglioteca.it.';m.className='fmsg err';}).then(function(){b.disabled=false;});
-        });
-      })();
-      </script>
+      <p class="eyebrow">Aglio nero</p>
+      <h2 style="margin-top:14px">Ordina <em>ora.</em></h2>
+      <p class="lead">1. Paga 35 € con carta sulla pagina sicura di SumUp.</p>
+      <a class="btn" href="https://pay.sumup.com/p/s/XD37022K0I">Paga 35 €</a>
+      <p class="lead">2. Poi mandaci nome, indirizzo e telefono per la spedizione.</p>
+      <a class="btn ghost" href="mailto:info@aglioteca.it?subject=Ordine%20Aglio%20nero">Invia l'indirizzo</a>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Aglioteca · Il negozio apre il 1 gennaio 2027: fino ad allora non si vende nulla.</span>
+    <span>© 2026 Aglioteca</span>
     <span><a href="/privacy.html">Privacy</a> · <a href="mailto:info@aglioteca.it">info@aglioteca.it</a></span>
   </div>
 </footer>
