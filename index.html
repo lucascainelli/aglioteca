@@ -167,7 +167,7 @@
         <h1>L'aglio italiano, <em>per provenienza.</em></h1>
         <p class="lead">Agli rari, stagionali e assaggiati, consegnati a casa con la loro storia.</p>
         <div class="diamond" aria-hidden="true"><i></i></div>
-        <a class="btn" href="#avviso">Avvisami</a>
+        <a class="btn" href="#catalogo">Ordina</a>
         <a class="btn ghost" href="vetrina.html">Vota la vetrina</a>
       </div>
       <img class="bulb" src="aglio.png" alt="Una testa d'aglio" width="600" height="678">
@@ -188,11 +188,11 @@
     </div>
   </section>
 
-  <section>
+  <section id="catalogo">
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Il catalogo</p>
-        <h2>Cosa troverai</h2>
+        <h2>Cosa trovi</h2>
       </div>
       <div class="grid">
         <a class="card" href="abbonamento.html"><span class="tag">In vendita</span>
@@ -235,41 +235,6 @@
         <li><b>2</b><span>Lo prepariamo e lo spediamo noi, senza intermediari.</span></li>
         <li><b>3</b><span>Arriva con la scheda: varietà, provenienza, produttore, come usarlo in cucina.</span></li>
       </ol>
-    </div>
-  </section>
-
-  <section class="signup" id="avviso">
-    <div class="wrap">
-      <p class="eyebrow">Notizie</p>
-      <h2 style="margin-top:14px">Ti avvisiamo <em>noi.</em></h2>
-      <p class="lead">Poche mail sui nuovi agli. Niente di più.</p>
-      <form class="signform" id="signform" novalidate>
-        <label for="em">Il tuo indirizzo email</label>
-        <input id="em" name="EMAIL" type="email" placeholder="nome@esempio.it" autocomplete="email" required>
-        <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
-        <input type="hidden" name="locale" value="it">
-        <label class="chk"><input type="checkbox" name="OPT_IN" id="optin" value="1" required><span>Acconsento a ricevere comunicazioni su Aglioteca e ho letto l'<a href="privacy.html">informativa privacy</a>.</span></label>
-        <button class="btn" type="submit">Avvisami</button>
-        <p class="fmsg" id="fmsg" role="status" aria-live="polite"></p>
-        <p class="fnote">Puoi annullare l'iscrizione in qualsiasi momento dal link in ogni mail.</p>
-      </form>
-      <script>
-      (function(){
-        var f=document.getElementById('signform'),m=document.getElementById('fmsg'),b=f.querySelector('button');
-        var URL="https://87c3c96e.sibforms.com/serve/MUIFANfQ7IEQFjxwBNiB3rtA8Vz3UjwYcQRFWRrLbbpHwcTEuxrPdcQU20frMWi-u5SefKS1lgFts7umMHgzQNijFoZcfHNvm_FkVdF_nWHXPJxUVEFLKorgvvo03xsyOatx-Sa4-id2Tmk1kn-L9vyq1lrSNOWG39cBC3xJYQ716dLVuQIvtudlJ4k4XFAFK3X8PMkZmRJECDaGlQ==?isAjax=1";
-        f.addEventListener('submit',function(e){
-          e.preventDefault(); m.className='fmsg';
-          var em=f.EMAIL.value.trim();
-          if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent='Controlla l\'indirizzo email.';m.className='fmsg err';return;}
-          if(!f.OPT_IN.checked){m.textContent='Serve il consenso per iscriverti.';m.className='fmsg err';return;}
-          b.disabled=true;
-          fetch(URL,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
-            if(d&&d.success){f.reset();m.textContent='Fatto. Ti abbiamo scritto: conferma l\'iscrizione dal link nella mail (controlla anche lo spam).';m.className='fmsg ok';}
-            else{m.textContent='Non è andata: riprova o scrivi a info@aglioteca.it.';m.className='fmsg err';}
-          }).catch(function(){m.textContent='Non è andata: riprova o scrivi a info@aglioteca.it.';m.className='fmsg err';}).then(function(){b.disabled=false;});
-        });
-      })();
-      </script>
     </div>
   </section>
 </main>
