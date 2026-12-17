@@ -148,6 +148,10 @@
     .steps{gap:28px}
   }
   @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  .grid{display:flex;flex-wrap:wrap;justify-content:center}
+  .grid>.card{flex:0 0 calc((100% - 40px)/3)}
+  @media(max-width:900px){.grid>.card{flex-basis:calc((100% - 20px)/2)}}
+  @media(max-width:720px){.grid>.card{flex-basis:100%}}
 </style>
 </head>
 <body>
@@ -181,7 +185,7 @@
       </div>
       <div>
         <p class="drop">Al banco l'aglio è «aglio». Qui no. Ogni testa ha una varietà, un territorio e un produttore, e si assaggia diversamente da tutte le altre.</p>
-        <p>Compriamo all'ingrosso direttamente dai produttori italiani. Ogni scheda dice da dove arriva, com'è fatto, a cosa serve in cucina.</p>
+        <p>Scegliamo direttamente dai produttori italiani. Ogni scheda dice da dove arriva, com'è fatto, a cosa serve in cucina.</p>
         <p>Aglioteca nasce nel mondo di <a href="https://vampiriitaliani.it">Vampiri Italiani</a>, l'associazione degli assaggiatori di aglio.</p>
       </div>
     </div>
@@ -204,11 +208,11 @@
           <h3>Aglio nero</h3>
           <p>Dolce, morbido, quasi senza odore. L'aglio che non sembra aglio.</p>
         <span class="more">Ordina →</span></a>
-        <article class="card">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 43S11 30 11 20a13 13 0 0 1 26 0c0 10-13 23-13 23z"/><circle cx="24" cy="20" r="4.5"/></svg>
-          <h3>Agli per provenienza</h3>
-          <p>Le varietà italiane, una per una, dal produttore a casa tua. Si sceglie per territorio.</p>
-        </article>
+        <a class="card" href="aglio-nero.html#sacca"><span class="tag">In vendita</span>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 18h34v23H7zM7 18l17 11 17-11M17 18v-4a7 7 0 0 1 14 0v4"/></svg>
+          <h3>La Sacca</h3>
+          <p>Tre agli neri, tre territori, in una borsa da regalare.</p>
+        <span class="more">Ordina →</span></a>
         <a class="card" href="cofanetto.html"><span class="tag">In vendita</span>
           <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="19" width="34" height="22"/><path d="M5 12h38v7H5zM24 12v29M24 12c-4-7-12-6-11-1 .5 3 7 1 11 1zM24 12c4-7 12-6 11-1-.5 3-7 1-11 1z"/></svg>
           <h3>La Treccia</h3>
@@ -230,7 +234,7 @@
         <h2>Dal produttore <em>a casa tua.</em></h2>
       </div>
       <ol class="steps">
-        <li><b>1</b><span>Scegli un aglio per provenienza, un cofanetto o l'abbonamento «Un aglio per volta»: un aglio diverso ogni due mesi.</span></li>
+        <li><b>1</b><span>Scegli l'aglio nero, un cofanetto o l'abbonamento «Un aglio per volta»: un aglio diverso ogni due mesi.</span></li>
         <li><b>2</b><span>Lo prepariamo e lo spediamo noi, senza intermediari.</span></li>
         <li><b>3</b><span>Arriva con la scheda: varietà, provenienza, produttore, come usarlo in cucina.</span></li>
       </ol>
